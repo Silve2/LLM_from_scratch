@@ -1,0 +1,53 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Tooling cache
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Experiment tracking
+wandb/
+
+# Model checkpoints and large artifacts
+checkpoints/
+runs/
+outputs/
+artifacts/
+
+*.pth
+*.ckpt
+*.bin
+
+# Optional local datasets/cache
+data/cache/
+data/tmp/
