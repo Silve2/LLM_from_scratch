@@ -489,7 +489,7 @@ Evaluated using [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluat
 |-----------|--------|-----------------------------|---------------------|----------------------|
 | ARC-Easy (acc) | 25.0% | **46.4%** | 43.8% | 49.0% |
 | HellaSwag (acc_norm) | 25.0% | **27.4%** | 28.9% | 33.6% |
-| LAMBADA (acc) | 0.0% | **12.5%** | 32.6% | 43.0% |
+| LAMBADA (acc) | 0.0% | **12.5%** | 45.99% | 55.48% |
 
 **Key takeaway**: the model **beats GPT-2 small on ARC-Easy** with less than half the active parameters and trained on 6x fewer tokens (1.6B vs ~10B). HellaSwag is near GPT-2 small. LAMBADA remains the largest gap this benchmark heavily rewards longer context windows (GPT-2 uses 1024 vs our 256) and more training data.
 
