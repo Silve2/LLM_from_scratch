@@ -546,3 +546,9 @@ This will compute:
 - The model uses ~93M total parameters (~48M active per token due to MoE top_k=2).
 - Training supports `--resume` to continue from `resume_checkpoint.pt` after interruptions.
 
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
